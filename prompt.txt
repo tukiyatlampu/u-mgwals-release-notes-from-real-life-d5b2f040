@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-mgwals-release-notes-from-real-life-d5b2f040 ("Release Notes From Real Life", $2, free, deadline 2 Dec 2026 19:05 WIB).
+
+Gate from the kit (competition.yaml): one line, 1 to 160 characters, UTF-8, not only whitespace. Judge (z-ai/glm-5.3-flash, Swiss pairwise) weighs, in order: (1) reads as a real one-line changelog/release note about an everyday habit or minor life bug; (2) a real joke or twist on the first pass; (3) a concrete moment, object, sound or number from the habit itself; (4) cuts to the point, funniest phrase last, never explains the joke; (5) flat, factual, unflattering release-note voice, no motivational uplift. Changelog vocabulary, version numbers and invented bug IDs sharpen a line.
+
+Entry (79 chars): "v1.3: The calendar now tracks 4 houseplants and supports recurring bereavement."
+
+Approach: a real changelog line — version number, flat voice, a concrete number (4 houseplants) — with the funniest phrase last ("recurring bereavement"). Drafted by gpt-6.1-sol Mode MAX, judged 81/100 as harsh critic; fix: "flagged as malware" was a generic software metaphor, replaced with the bereavement payoff.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (length + single line; the version number carries its own periods, so no terminator count), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write (this session), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
