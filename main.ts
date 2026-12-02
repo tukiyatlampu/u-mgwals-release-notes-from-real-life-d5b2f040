@@ -13,6 +13,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One line, 79 characters, written verbatim to /output/entry.txt.
 const LINE =
   "v1.3: The calendar now tracks 4 houseplants and supports recurring bereavement.";
 
